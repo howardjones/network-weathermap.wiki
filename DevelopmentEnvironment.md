@@ -11,6 +11,6 @@ There is a script in the git repo called `dev-bootstrap.sh` that should get a Ub
 
 After that, try running `./test.sh` which should kick off all the PHPunit tests. You see results on the console, but especially for the image-based tests, you can browse results. `cd test-suite; php -S 0.0.0.0:8000` will get you a quick and dirty web browser on http://{yourserver}:8000/ for recent PHP versions. You can browse the image tests, or just the failed image tests, to see what the diffs were from the reference images.
 
-For a lot of things, you don't actually need Cacti.In theory, only changes to the setup.php or cacti-* files will need it. Once code-coverage for lib/cacti-* is above 0%, I hope that those will be testable without Cacti, even (or with just a dummy copy of the Cacti code).
+For a lot of things, you don't actually need Cacti. In theory, only changes to the setup.php or cacti-* files will need it. Once code-coverage for lib/cacti-* is above 0%, I hope that those will be testable without Cacti, even (or with just a dummy copy of the Cacti code).
 
 Also, starting with this version, the Makefile actually builds a distribution in the dist/ directory, which is what gets zipped/tarred for release. You can't just git clone into your Cacti plugins folder anymore. Sorry about that. That means that code changes 
