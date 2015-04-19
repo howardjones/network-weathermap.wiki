@@ -13,4 +13,4 @@ After that, try running `./test.sh` which should kick off all the PHPunit tests.
 
 For a lot of things, you don't actually need Cacti. In theory, only changes to the setup.php or cacti-* files will need it. Once code-coverage for lib/cacti-* is above 0%, I hope that those will be testable without Cacti, even (or with just a dummy copy of the Cacti code).
 
-Also, starting with this version, the Makefile actually builds a distribution in the dist/ directory, which is what gets zipped/tarred for release. You can't just git clone into your Cacti plugins folder anymore. Sorry about that. That means that code changes 
+Also, starting with this post-0.97 version, the Makefile actually builds a distribution in the dist/ directory, which is what gets zipped/tarred for release. You can't just git clone into your Cacti plugins folder anymore. Sorry about that. That means that code changes 
