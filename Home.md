@@ -1,4 +1,3 @@
 Welcome to the network-weathermap wiki!
 
-I just added a couple of pages to keep track of the current work.
-
+I just added a couple of pages to keep track of the current work, especially the [Refactoring](Refactoring)
